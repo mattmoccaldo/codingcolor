@@ -1,0 +1,10 @@
+body{
+    background-color:darkkhaki;
+    color: aliceblue;
+    padding: 20px;
+}
+h1 {color:black;}
+
+#error  {
+    color: crimson;
+}
